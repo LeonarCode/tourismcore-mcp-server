@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tourismcore": {
+      "command": "php",
+      "args": ["app/mcp_server/server.php"]
+    }
+  }
+}

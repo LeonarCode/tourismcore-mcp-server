@@ -1,0 +1,11 @@
+{
+    "require": {
+        "mcp/sdk": "^0.10.0",
+        "vlucas/phpdotenv": "^5.8"
+    },
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    }
+}
